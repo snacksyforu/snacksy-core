@@ -136,4 +136,51 @@ dist
 
 # Vite logs files
 vite.config.js.timestamp-*
-vite.config.ts.timestamp-*
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/build_old*/
+
+# Symbolic links for plugins
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Android
+.gradle/
+/android/app/debug/
+/android/app/profile/
+/android/app/release/
+/android/app/src/main/res/drawable-*/
+/android/app/src/main/res/mipmap-*/
+/android/local.properties
+/android/**/generated/
+/android/gen/
+/android/gradlew
+/android/gradlew.bat
+
+# iOS
+.generated/
+/ios/Flutter/.last_build_id
+/ios/Flutter/Ephemeral/
+/ios/Flutter/Generated.xcconfig
+/ios/Flutter/flutter_export_environment.sh
+/ios/ServiceDefinitions.json
+/ios/Runner/GeneratedPluginRegistrant.h
+/ios/Runner/GeneratedPluginRegistrant.m
+/ios/Pods/
+/ios/.symlinks/
+/ios/Flutter/App.framework
+/ios/Flutter/Flutter.framework
+/ios/Flutter/Generated.xcconfig
+/ios/Flutter/tmp/
+
+# Web
+/web/index.html.tmp
+/web/flutter_service_worker.js
+/web/manifest.json
+/web/version.json
+
